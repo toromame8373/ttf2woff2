@@ -1,0 +1,13 @@
+[package]
+name = "ttf2woff2-drop"
+version = "1.0.0"
+edition = "2021"
+description = "Drag & drop TTF/OTF to WOFF2 converter"
+license = "GPL-3.0-only"
+
+[dependencies]
+ttf2woff2 = { version = "0.14", default-features = false }
+
+[profile.release]
+opt-level = 3
+strip = true
